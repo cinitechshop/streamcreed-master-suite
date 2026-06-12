@@ -3,7 +3,7 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Tampermonkey](https://img.shields.io/badge/Tampermonkey-00485B?style=for-the-badge&logo=tampermonkey&logoColor=white)
 
-**StreamCreed Master Suite** es un UserScript desarrollado en JavaScript diseñado para optimizar, automatizar y acelerar drásticamente el flujo de trabajo dentro del panel CMS StreamCreed, específicamente en los módulos de administración de series e importación de episodios m3u.
+**StreamCreed Master Suite** es un UserScript desarrollado en JavaScript diseñado para optimizar, automatizar y acelerar drásticamente el flujo de trabajo dentro del panel CMS StreamCreed, específicamente en los módulos de administración de series e importación de episodios.
 
 ## 💡 El Problema y la Solución (Experiencia de Uso)
 
